@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+
+<!--todos os metadados ficam dentro dos html-->
+
+<html lang="pt-br">
+    <head>
+        <title>quiz de programação</title>
+        <meta name="description" content="quiz interativo de programação">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header> 
+                <h1>Quiz para Programação</h1>
+                <p>Teste seus conhecimentos de programação com nosso quiz interativo! Responda perguntas sobre linguagens de programação, algoritmos e conceitos de desenvolvimento <br>e aprenda enquanto se diverte!</p>
+        </header>
+        <main>
+            <!--introdução-->
+            <section>
+                <h2>Sobre esse quiz</h2>
+                <p><strong>Este quiz</strong> é projetado para testar seus conhecimentos em programação. Ele abrange uma variedade de tópicos, <em>incluindo linguagens de programação, como <abbr title="HyperText Markup Language"><strong>HTML</strong></abbr> e <abbr title="Cascading Style Sheets"><strong>CSS</strong></abbr>, estruturas de dados, algoritmos e conceitos de desenvolvimento.</em></p>
+                <p>Cada pergunta tem múltiplas opções de resposta, e você pode escolher a que acha correta. No final do quiz, você receberá uma pontuação com base em suas respostas. <br>Divirta-se e aprenda ao mesmo tempo!</p>
+            </section>
+            <!--perguntas 1-->
+            <section>
+                <h2><p><strong>Pergunta 1: Qual é a linguagem de programação mais utilizada para desenvolvimento web?</strong></p></h2>
+                <form>
+                    <input type="radio" value="Python" id=p1a name="pergunta1">
+                    <label for="p1a">Python</label><br>
+                    <input type="radio" value="JavaScript" id=p1b name="pergunta1">
+                    <label for="p1b">JavaScript</label><br>
+                    <input type="radio" value="HTML" id=p1c name="pergunta1">
+                    <label for="p1c">HTML</label><br>
+                    <input type="radio" value="C++" id=p1d name="pergunta1">
+                    <label for="p1d">C++</label><br>
+
+                </form>
+                
+            </section>
+            <!--pergunta 2-->
+            <section>
+                <h2>Pergunta 2: Na URL https://www.google.com o trecho "google.com" é o _____</h2>
+                <form> 
+                    <input type="text" id="p2" name="pergunta2" placeholder="Digite sua resposta aqui">
+                </form>
+            </section>
+            <!--pergunta 3: senha-->
+            <section>
+                <h2>Pergunta 3: Escreva um exemplo de senha forte</h2>
+                <form>
+                    <input type="password" id="p3" name="pergunta3" placeholder="Digite sua resposta aqui">
+                </form>
+            </section>
+            <!--pergunta 4: versao html-->
+            <section>
+                <h2>Pergunta 4: Em que ano o HTML lançou sua primeira versão?</h2>
+                <form>
+                    <input type="date" id="p4" name="pergunta4">
+                </form>
+            </section>
+            <!--pergunta 5: multipla escolha-->
+            <section>
+                <h2>Pergunta 5: Quais dessas tecnologias são considerads lingugens de programação?</h2>
+                <form>
+                    <input type="checkbox" value="HTML" id=p5a name="pergunta5">
+                    <label for="p5a">HTML</label><br>
+                    <input type="checkbox" value="JavaScript" id=p5b name="pergunta5">
+                    <label for="p5b">JavaScript</label><br>
+                    <input type="checkbox" value="CSS" id=p5c name="pergunta5">
+                    <label for="p5c">CSS</label><br>
+                    <input type="checkbox" value="Python" id=p5d name="pergunta5">
+                    <label for="p5d">Python</label><br>
+
+                </form>
+
+            </section>
+            <!--pergunta 6: upload arquivo-->
+            <section>
+                <h2>Pergunta 6: Faça o upload de um arquivo contendo um código HTML</h2>
+                <form>
+                    <input type="file" id="p6" name="pergunta6">
+                </form>
+            </section>
+            <!--pergunta 7: menu suspenso-->
+            <section>
+                <h2>Pergunta 7: Qual vc mais gosta?</h2>
+                <form>
+                    <select name="pergunta7" id="p7">
+                        <option value="id">id</option>
+                        <option value="type">type</option>
+                        <option value="placeholder">placeholder</option>
+                    </select>
+                </form>
+            </section>
+            <!--pergunta 8: imagens-->
+            <section>
+                <h2>Pergunta 8: Oq vc ve ao olhar para a imagem abaixo?</h2>
+                <img src="aura.jpg" alt="aura" width="300">
+                <input type="text" id="p8" name="pergunta8" placeholder="Digite sua resposta aqui..">
+            </section>
+            <!--tabela-->
+            <section>
+                <h2>Tabela de Pontuação</h2>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Pontuação</th>
+                            <th>Avaliação</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>0-2</td>
+                            <td>Não desiste ainda porra</td>
+                        </tr>
+                        <tr>
+                            <td>3-5</td>
+                            <td>Tá indo bem, mas pode melhorar</td>
+                        </tr>
+                        <tr>
+                            <td>6-8</td>
+                            <td>Parabéns, vc é um programador de primeira</td>
+                        </tr>
+                        <tr>
+                            <td>9-10</td>
+                            <td>Vc é um deus da programação, parabéns</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">Lembre-se: a pontuação é apenas uma forma de avaliar seu conhecimento, mas o mais importante é continuar aprendendo e se divertindo com a programação!</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+            <!--respostas-->
+            <section>
+                <h2>Verifique as respostas</h2>
+                <details>
+                    <summary>Clique para ver as respostas corretas</summary>
+                    <ol>
+                        <li>HTML</li>
+                        <li>Domínio</li>
+                        <li>Exemplo de senha forte: "P@ssw0rd!2024"</li>
+                        <li>1991</li>
+                        <li>JavaScript e Python</li>
+                        <li>Faça o upload de um arquivo HTML válido</li>
+                        <li>Resposta pessoal, pode variar</li>
+                        <li>Aura</li>
+                    </ol>
+                </details>
+            </section>
+            <!--formulario-->
+            <section>
+                <h2>MIM DA SEU FEEDACK</h2>
+                <form>
+                    <fieldset>
+                        <legend>Deixe seu comentario sobre o quiz</legend>
+                        <label for="nome">Digite seu nome:</label><br>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome aqui"><br>
+                        <label for="email">Digite seu email:</label><br>
+                        <input type="email" id="email" name="email" placeholder="Seu email aqui"><br>
+                        <label for="coments">Deixe seu comentario:</label><br>
+                        <textarea id="coments" name="comentario" placeholder="Digite seu comentario aqui" rows="4" cols="50" placeholder="Digite seu comentario aqui"></textarea><br>
+                        <input type="submit" value="Enviar Comentario">
+                    </fieldset>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2026 Quiz de Programação. Todos os direitos reservados.</p>
+            <p>Para conhecer outros quizes <a href="https://wa.me/43991712927" target="_blank">clique aqui</a>:</p>
+        </footer>
+    </body>
+</html>
